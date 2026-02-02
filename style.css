@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* Form Box */
+.form-box {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4CAF50;
+}
+
+button {
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Search Box */
+.search-box {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Passwords List */
+#passwordsList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.empty {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+}
+
+/* Password Card */
+.password-card {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.password-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.password-card p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.password-card button {
+    margin-right: 5px;
+    margin-top: 10px;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-show {
+    background-color: #2196F3;
+}
+
+.btn-show:hover {
+    background-color: #0b7dda;
+}
+
+.btn-copy {
+    background-color: #FF9800;
+}
+
+.btn-copy:hover {
+    background-color: #e68900;
+}
+
+.btn-delete {
+    background-color: #f44336;
+}
+
+.btn-delete:hover {
+    background-color: #da190b;
+}
